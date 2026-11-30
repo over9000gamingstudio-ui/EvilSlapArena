@@ -52,6 +52,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5967334700958038341, guid: d7b6f062f49416f4494f2341718877d6, type: 3}
+      propertyPath: m_Color.b
+      value: 0.4392157
+      objectReference: {fileID: 0}
+    - target: {fileID: 5967334700958038341, guid: d7b6f062f49416f4494f2341718877d6, type: 3}
+      propertyPath: m_Color.g
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5967334700958038341, guid: d7b6f062f49416f4494f2341718877d6, type: 3}
+      propertyPath: m_Color.r
+      value: 0.2509804
+      objectReference: {fileID: 0}
     - target: {fileID: 6229310518019272359, guid: d7b6f062f49416f4494f2341718877d6, type: 3}
       propertyPath: m_Name
       value: PH_Altar_Base_Curacion
